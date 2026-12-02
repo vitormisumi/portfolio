@@ -25,7 +25,7 @@
 
 {#if selectedSection.images.length}
 	<figure
-		class="border-secondary shadow-secondary/20 grid rounded-lg border p-2 shadow-2xl md:p-4 landscape:p-2">
+		class="grid rounded-lg border border-secondary p-2 shadow-2xl shadow-secondary/20 md:p-4 landscape:p-2">
 		<div class="h-full w-full"></div>
 		{#key currentImageIndex}
 			<img

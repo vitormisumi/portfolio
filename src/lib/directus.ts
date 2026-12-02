@@ -1,4 +1,4 @@
-import { PUBLIC_DIRECTUS_API_URL } from '$env/static/public';
+import { PUBLIC_DIRECTUS_API_URL } from '$app/env/public';
 import { createDirectus, rest } from '@directus/sdk';
 
 function getDirectusInstance(fetch: any) {

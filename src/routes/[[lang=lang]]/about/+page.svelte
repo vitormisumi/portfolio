@@ -15,7 +15,7 @@
 			{#each data.about_sections as section}
 				<li>
 					<button
-						class="hover:text-accent list-item cursor-pointer text-left {section.id ===
+						class="list-item cursor-pointer text-left hover:text-accent {section.id ===
 						selectedSection.id
 							? 'underline underline-offset-4'
 							: ''}"
