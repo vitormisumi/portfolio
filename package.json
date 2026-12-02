@@ -42,6 +42,8 @@
 		"mode-watcher": "^1.1.0"
 	},
 	"overrides": {
-		"@sveltejs/kit": "^3.4.1"
+		"runed": {
+			"@sveltejs/kit": "$@sveltejs/kit"
+		}
 	}
 }
