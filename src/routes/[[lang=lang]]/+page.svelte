@@ -2,7 +2,7 @@
 	import { navigating } from '$app/state';
 	import { onMount } from 'svelte';
 	import { fade, fly } from 'svelte/transition';
-	import { PUBLIC_URL } from '$env/static/public';
+	import { PUBLIC_URL } from '$app/env/public';
 	import * as Carousel from '$lib/components/ui/carousel/index.js';
 	import Autoplay from 'embla-carousel-autoplay';
 
