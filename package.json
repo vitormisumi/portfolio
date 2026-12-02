@@ -36,7 +36,7 @@
 	},
 	"type": "module",
 	"dependencies": {
-		"@directus/sdk": "^20.3.0",
+		"@directus/sdk": "^27.2.0",
 		"embla-carousel-autoplay": "^8.6.0",
 		"iconify-icon": "^3.0.5",
 		"mode-watcher": "^1.1.0"
