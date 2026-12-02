@@ -149,31 +149,31 @@
 		@apply border-border outline-ring/50;
 	}
 	h1 {
-		@apply font-roboto text-light text-xl font-medium transition-colors;
+		@apply font-roboto text-xl font-medium text-light transition-colors;
 	}
 	h2 {
-		@apply font-roboto text-dark dark:text-light text-lg font-medium transition-colors landscape:text-xl;
+		@apply font-roboto text-lg font-medium text-dark transition-colors landscape:text-xl dark:text-light;
 	}
 	h3 {
-		@apply font-roboto text-dark dark:text-light text-base transition-colors landscape:text-base;
+		@apply font-roboto text-base text-dark transition-colors landscape:text-base dark:text-light;
 	}
 	p {
 		@apply font-mono text-sm font-extralight transition-colors landscape:text-base;
 	}
 	body {
-		@apply bg-light dark:bg-dark transition-colors;
+		@apply bg-light transition-colors dark:bg-dark;
 		scrollbar-width: thin;
 	}
 	a,
 	button {
-		@apply hover:text-accent font-mono transition-colors;
+		@apply font-mono transition-colors hover:text-accent;
 	}
 	label {
 		@apply font-mono;
 	}
 	input,
 	textarea {
-		@apply bg-secondary/20 text-dark placeholder:text-secondary/70 dark:text-light rounded-sm px-2 py-1 placeholder:text-sm;
+		@apply rounded-sm bg-secondary/20 px-2 py-1 text-dark placeholder:text-sm placeholder:text-secondary/70 dark:text-light;
 	}
 }
 

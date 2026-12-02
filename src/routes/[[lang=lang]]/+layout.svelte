@@ -62,7 +62,7 @@
 <div class="relative flex h-dvh flex-col justify-between overflow-hidden">
 	{#if pageLoaded}
 		<header
-			class="from-dark/10 dark:from-light/5 bg-linear-to-b to-transparent px-6 py-4 landscape:py-2 landscape:lg:px-12 landscape:lg:py-8"
+			class="bg-linear-to-b from-dark/10 to-transparent px-6 py-4 landscape:py-2 landscape:lg:px-12 landscape:lg:py-8 dark:from-light/5"
 			in:fly={{ y: -100, delay: 4500, duration: route ? 0 : 1000 }}>
 			<button
 				class="cursor-pointer landscape:hidden"
@@ -117,21 +117,25 @@
 								icon={mode.current === 'dark' ? 'ic:round-dark-mode' : 'ic:round-light-mode'}
 							></iconify-icon>
 						</Button>
-						<div class="divide-secondary-foreground grid grid-cols-2 place-items-center divide-x">
+						<div class="grid grid-cols-2 place-items-center divide-x divide-secondary-foreground">
 							<a
 								href="/pt/{route}"
 								lang="pt"
 								aria-label="Mudar para Português"
 								aria-current={page.params.lang === 'pt' ? 'true' : 'false'}
 								class="pr-2 {page.params.lang === 'pt' ? 'text-accent' : ''}"
-								onclick={() => (showMenu = false)}>PT</a>
+								onclick={() => (showMenu = false)}>
+								PT
+							</a>
 							<a
 								href="/en/{route}"
 								lang="en"
 								aria-label="Change to English"
 								aria-current={page.params.lang === 'en' ? 'true' : 'false'}
 								class="pl-2 {page.params.lang === 'en' ? 'text-accent' : ''}"
-								onclick={() => (showMenu = false)}>EN</a>
+								onclick={() => (showMenu = false)}>
+								EN
+							</a>
 						</div>
 					</div>
 				</nav>
@@ -153,13 +157,13 @@
 			</main>
 		{/key}
 		<footer
-			class="border-secondary flex items-center overflow-hidden border-t whitespace-nowrap"
+			class="flex items-center overflow-hidden border-t border-secondary whitespace-nowrap"
 			in:fly={{ y: 100, delay: 4500, duration: route ? 0 : 1000 }}>
 			<div class="relative flex w-screen items-center py-3 md:py-4 lg:py-6">
 				<div
-					class="from-light via-light dark:from-dark dark:via-dark absolute top-0 left-0 z-50 h-full w-1/12 bg-linear-to-r via-25% to-transparent transition-colors">
+					class="absolute top-0 left-0 z-50 h-full w-1/12 bg-linear-to-r from-light via-light via-25% to-transparent transition-colors dark:from-dark dark:via-dark">
 				</div>
-				<ul class="animate-infinite-scroll inline-flex w-max">
+				<ul class="inline-flex w-max animate-infinite-scroll">
 					{#each data.technologies as technology}
 						<li class="mx-8 inline-flex md:mx-16 lg:mx-20">
 							<iconify-icon
@@ -169,7 +173,7 @@
 						</li>
 					{/each}
 				</ul>
-				<ul class="animate-infinite-scroll inline-flex w-max" aria-hidden="true">
+				<ul class="inline-flex w-max animate-infinite-scroll" aria-hidden="true">
 					{#each data.technologies as technology}
 						<li class="mx-8 inline-flex md:mx-16 lg:mx-20">
 							<iconify-icon
@@ -180,7 +184,7 @@
 					{/each}
 				</ul>
 				<div
-					class="from-light via-light dark:from-dark dark:via-dark absolute top-0 right-0 z-50 h-full w-1/12 bg-linear-to-l via-25% to-transparent transition-colors">
+					class="absolute top-0 right-0 z-50 h-full w-1/12 bg-linear-to-l from-light via-light via-25% to-transparent transition-colors dark:from-dark dark:via-dark">
 				</div>
 			</div>
 		</footer>

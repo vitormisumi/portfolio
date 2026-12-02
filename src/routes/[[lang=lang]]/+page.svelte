@@ -38,11 +38,11 @@
 			class="relative flex aspect-[1.6] w-full max-w-xs flex-col justify-end gap-2 md:max-w-sm lg:max-w-md landscape:max-w-64 landscape:md:max-w-xs landscape:lg:max-w-sm landscape:xl:max-w-md landscape:2xl:max-w-xl">
 			<div class="relative flex h-full flex-col items-center justify-end">
 				<div class="relative w-full" in:fly={{ y: 500, duration: duration }}>
-					<p class="text-dark dark:text-light w-full text-xs lg:text-base">
+					<p class="w-full text-xs text-dark lg:text-base dark:text-light">
 						{data.home.translations[0].welcome_message}
 					</p>
 					<h1
-						class="stroke-dark font-roboto text-dark dark:fill-light dark:stroke-light stroke-1 text-5xl font-bold uppercase">
+						class="stroke-dark stroke-1 font-roboto text-5xl font-bold text-dark uppercase dark:fill-light dark:stroke-light">
 						<svg viewBox="0 0 300 37" class="absolute -z-10 w-full">
 							<text
 								x="0"
@@ -70,7 +70,7 @@
 					src="https://directus.vitormisumi.com/assets/{data.home.profile_image
 						.id}?width=400&format=auto"
 					alt={data.home.name}
-					class="shadow-secondary absolute -z-10 h-full drop-shadow-[0_0_4px_rgba(255,252,242,0.2)]"
+					class="absolute -z-10 h-full shadow-secondary drop-shadow-[0_0_4px_rgba(255,252,242,0.2)]"
 					in:fly={{ x: 500, duration: duration, delay: profileImageDelay }} />
 			</div>
 			<div
@@ -108,7 +108,7 @@
 								src="https://directus.vitormisumi.com/assets/{project.home_image
 									.id}?width=600&format=auto"
 								alt={project.translations[0].title}
-								class="bg-secondary rounded-lg border p-2" />
+								class="rounded-lg border bg-secondary p-2" />
 						</Carousel.Item>
 					{/each}
 				</Carousel.Content>

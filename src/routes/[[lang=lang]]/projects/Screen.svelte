@@ -23,7 +23,7 @@
 					onloadstart={() => (imageLoading = true)}
 					onload={() => (imageLoading = false)}
 					alt={page.params.lang === 'pt' ? 'Screenshot do projeto' : 'Screenshot of project'}
-					class="bg-secondary rounded-lg border p-2" />
+					class="rounded-lg border bg-secondary p-2" />
 			</Carousel.Item>
 		{/each}
 	</Carousel.Content>

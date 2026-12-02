@@ -15,7 +15,7 @@
 			{#each data.projects as project, i}
 				<li>
 					<button
-						class="hover:text-accent list-item max-w-32 truncate text-left md:max-w-44 lg:max-w-60 {project.id ===
+						class="list-item max-w-32 truncate text-left hover:text-accent md:max-w-44 lg:max-w-60 {project.id ===
 						selectedProject.id
 							? 'underline underline-offset-4'
 							: ''}"
@@ -39,8 +39,9 @@
 					<div>
 						<a
 							href={selectedProject.link}
-							class="font-roboto text-dark dark:text-light text-lg font-medium"
-							>{selectedProject.translations[0].title}</a>
+							class="font-roboto text-lg font-medium text-dark dark:text-light">
+							{selectedProject.translations[0].title}
+						</a>
 						<h3 class="font-mono text-xs font-extralight capitalize">
 							<time datetime={selectedProject.start_date}>
 								{new Date(selectedProject.start_date)
