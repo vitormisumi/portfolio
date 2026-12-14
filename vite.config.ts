@@ -19,18 +19,24 @@ export default defineConfig(({ command }) => ({
 							mode: 'hash' as const,
 							directives: {
 								'default-src': ['self'],
-								'script-src': ['self', 'https://umami.vitormisumi.com'],
+								// SvelteKit does not hash ModeWatcher's initial-mode inline script
+								// injected via {@html}; update this hash if mode-watcher changes.
+								'script-src': [
+									'self',
+									'https://umami.vitormisumi.com',
+									'sha256-Cr3r+iKjDTUxJaxM3r/Iq0ow6clOB9AqoT6j0wMFMIM='
+								],
 								'script-src-attr': ['none'],
 								'style-src': ['self', 'unsafe-inline', 'https://fonts.googleapis.com'],
 								'font-src': ['self', 'https://fonts.gstatic.com'],
 								'img-src': ['self', 'data:', 'https://directus.vitormisumi.com'],
 								'connect-src': [
 									'self',
+									'https://directus.vitormisumi.com',
 									'https://umami.vitormisumi.com',
 									'https://api.web3forms.com',
 									'https://api.iconify.design',
-									'https://api.simplesvg.com',
-									'https://api.unisvg.com'
+									'https://api2.iconify.design'
 								],
 								'form-action': ['self', 'https://api.web3forms.com'],
 								'object-src': ['none'],
